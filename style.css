@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #475569;
+    background-color: #ffffff;
+    padding-top: 72px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 1.25rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: #475569;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    padding: 0.25rem 0.35rem;
+}
+
+.nav-link:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    line-height: 1.15;
+}
+
+.highlight {
+    color: #2563eb;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: #475569;
+    margin: 0.5rem auto 1.5rem;
+    max-width: 60ch;
+}
+
+.section-title {
+    font-size: 1.75rem;
+    color: #1e293b;
+    margin-bottom: 1.25rem;
+    text-align: center;
+}
+
+.about {
+    padding: 3.5rem 0;
+    background-color: #ffffff;
+}
+
+.about-content {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1 1 520px;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-text p {
+    margin-bottom: 1.25rem;
+    font-size: 1.05rem;
+    color: #475569;
+}
+
+.skills {
+    flex: 0 0 320px;
+    min-width: 220px;
+    background: #f8fafc;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    align-self: center;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.skills-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 1rem;
+}
+
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    list-style: none;
+    padding: 0;
+}
+
+.skill-item {
+    background: #ffffff;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    color: #1e293b;
+    border-left: 3px solid #2563eb;
+    transition: transform 0.18s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.skill-item:hover {
+    transform: translateX(4px);
+}
+
+.contact {
+    padding: 3.5rem 0;
+    text-align: center;
+    background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.contact-text {
+    font-size: 1.05rem;
+    max-width: 500px;
+    margin: 0 auto 1.25rem;
+}
+
+.say-hello{
+    border: 1px solid rgba(178, 177, 177, 0.598);
+    padding: 0.6rem 1rem;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.say-hello:hover{
+    border: none;
+    background: #2563eb;
+    color: white;
+}
+
+.footer {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+@media (max-width: 992px) {
+    .nav-logo {
+        font-size: 1.15rem;
+    }
+
+    .skills {
+        flex: 0 0 280px;
+    }
+
+    .about-content {
+        gap: 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 64px;
+    }
+
+    .nav-container {
+        padding: 0.75rem 1rem;
+    }
+
+    .hero {
+        padding: 3rem 1rem;
+        min-height: calc(100vh - 64px);
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-text,
+    .skills {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .skills {
+        width: 100%;
+        order: 2;
+    }
+
+    .about-text {
+        order: 1;
+    }
+
+    .skills-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .hero-title {
+        font-size: 1.75rem;
+    }
+
+    .skills-list {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-menu {
+        gap: 0.75rem;
+    }
+}
